@@ -1,1 +1,0 @@
-# Privacy-Policy-and-Terms-and-Condition

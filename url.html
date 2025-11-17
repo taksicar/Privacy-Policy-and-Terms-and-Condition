@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية والشروط والأحكام - تطبيق اسحبني</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: #f8f9fa;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .nav-tab {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            background: #f8f9fa;
+            border: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #555;
+            transition: all 0.3s ease;
+        }
+
+        .nav-tab:hover {
+            background: #e9ecef;
+        }
+
+        .nav-tab.active {
+            background: white;
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            margin-bottom: -3px;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin: 15px 0 15px 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-right: 4px solid #667eea;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            border-right: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.3em;
+            font-weight: bold;
+            display: inline-block;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-box a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .nav-tab {
+                font-size: 0.9em;
+                padding: 15px 10px;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            h3 {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚗 تطبيق اسحبني</h1>
+            <p>سياسة الخصوصية والشروط والأحكام</p>
+        </div>
+
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showTab('privacy')">سياسة الخصوصية</button>
+            <button class="nav-tab" onclick="showTab('terms')">الشروط والأحكام</button>
+        </div>
+
+        <div class="content">
+            <!-- سياسة الخصوصية -->
+            <div id="privacy" class="tab-content active">
+                <h2>سياسة الخصوصية</h2>
+
+                <div class="section">
+                    <p>نحن في تطبيق <strong>اسحبني</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح هذه السياسة كيفية جمع واستخدام وحماية معلوماتك عند استخدام تطبيقنا.</p>
+                </div>
+
+                <h3>📊 المعلومات التي نجمعها</h3>
+                <div class="section">
+                    <p>عند استخدامك للتطبيق، قد نقوم بجمع بعض المعلومات مثل:</p>
+                    <ul>
+                        <li><strong>المعلومات الشخصية:</strong> الاسم، البريد الإلكتروني، ورقم الهاتف</li>
+                        <li><strong>بيانات الموقع:</strong> موقعك الجغرافي أثناء طلب الخدمة</li>
+                        <li><strong>بيانات الدفع:</strong> معلومات الدفع (إذا كانت مطلوبة)</li>
+                    </ul>
+                </div>
+
+                <h3>🎯 كيفية استخدام البيانات</h3>
+                <div class="section">
+                    <p>نستخدم هذه البيانات فقط لغرض:</p>
+                    <ul>
+                        <li>تقديم الخدمة وتحسينها بشكل مستمر</li>
+                        <li>التواصل معك عند الحاجة لضمان جودة الخدمة</li>
+                        <li>ضمان أمان وسلامة جميع المستخدمين</li>
+                        <li>معالجة المدفوعات وإتمام الطلبات</li>
+                    </ul>
+                </div>
+
+                <h3>🔒 مشاركة البيانات</h3>
+                <div class="section">
+                    <div class="highlight">
+                        <strong>⚠️ تعهد مهم:</strong> لن نبيع بياناتك أو نشاركها مع أطراف ثالثة إلا في الحالات التالية:
+                    </div>
+                    <ul>
+                        <li>إذا كان ذلك مطلوبًا قانونيًا من قبل الجهات الرسمية</li>
+                        <li>مع شركاء موثوقين لتقديم الخدمة (مثل بوابات الدفع أو خدمات الخرائط)</li>
+                        <li>في حالات الطوارئ لضمان السلامة العامة</li>
+                    </ul>
+                </div>
+
+                <h3>✅ حقوقك</h3>
+                <div class="section">
+                    <p>أنت تتحكم في بياناتك بشكل كامل:</p>
+                    <ul>
+                        <li>يمكنك الاطلاع على بياناتك الشخصية في أي وقت</li>
+                        <li>يمكنك طلب تعديل أو تحديث بياناتك</li>
+                        <li>يمكنك طلب حذف حسابك وجميع بياناتك من خلال الزر المخصص في التطبيق</li>
+                        <li>يمكنك إيقاف خدمات الموقع من إعدادات جهازك</li>
+                    </ul>
+                </div>
+
+                <h3>🛡️ أمان البيانات</h3>
+                <div class="section">
+                    <p>نستخدم أحدث التقنيات والإجراءات الأمنية لحماية بياناتك من الوصول غير المصرح به أو الاستخدام غير القانوني. جميع البيانات الحساسة يتم تشفيرها ونقلها عبر قنوات آمنة.</p>
+                </div>
+            </div>
+
+            <!-- الشروط والأحكام -->
+            <div id="terms" class="tab-content">
+                <h2>الشروط والأحكام</h2>
+
+                <div class="section">
+                    <p>مرحبًا بك في تطبيق <strong>اسحبني</strong>. باستخدامك للتطبيق، فإنك توافق على الالتزام بالشروط والأحكام التالية:</p>
+                </div>
+
+                <h3>1️⃣ استخدام التطبيق</h3>
+                <div class="section">
+                    <ul>
+                        <li>يجب أن يكون عمرك <strong>18 سنة على الأقل</strong> لاستخدام التطبيق</li>
+                        <li>استخدامك للتطبيق يعني موافقتك الكاملة على هذه الشروط والأحكام</li>
+                        <li>يجب استخدام التطبيق للأغراض القانونية فقط</li>
+                        <li>يُمنع استخدام التطبيق بأي طريقة قد تضر بالتطبيق أو تعطله</li>
+                    </ul>
+                </div>
+
+                <h3>2️⃣ الخدمات</h3>
+                <div class="section">
+                    <ul>
+                        <li>التطبيق يربط بين السائقين والمستخدمين لطلب خدمات النقل والتوصيل</li>
+                        <li>نحن مجرد <strong>وسيط تكنولوجي</strong> ولسنا مسؤولين عن أي تعامل مباشر بين السائق والراكب خارج المنصة</li>
+                        <li>الخدمة متاحة وفقًا للتوافر ولا نضمن توفرها بشكل دائم</li>
+                    </ul>
+                </div>
+
+                <h3>3️⃣ المسؤولية</h3>
+                <div class="section">
+                    <div class="highlight">
+                        <strong>⚠️ إخلاء مسؤولية:</strong>
+                        <ul style="margin-top: 10px;">
+                            <li>تطبيق اسحبني غير مسؤول عن أي أضرار، تأخير، أو فقدان ناتج عن استخدام الخدمة</li>
+                            <li>السائق هو المسؤول المباشر عن سلامة الرحلة والالتزام بالقوانين المرورية</li>
+                            <li>المستخدم مسؤول عن التحقق من هوية السائق قبل الركوب</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>4️⃣ المدفوعات</h3>
+                <div class="section">
+                    <ul>
+                        <li>الأسعار تُعرض بوضوح داخل التطبيق قبل تأكيد الطلب</li>
+                        <li>قد تُطبق رسوم إضافية في حالات خاصة (مثل الإلغاء المتأخر، أوقات الذروة، أو المسافات الإضافية)</li>
+                        <li>جميع المدفوعات تتم عبر وسائل الدفع المعتمدة في التطبيق</li>
+                        <li>في حالة وجود نزاع على الدفع، يمكنك التواصل مع الدعم الفني</li>
+                    </ul>
+                </div>
+
+                <h3>5️⃣ الحساب</h3>
+                <div class="section">
+                    <ul>
+                        <li>يجب تقديم معلومات <strong>صحيحة ودقيقة</strong> عند التسجيل</li>
+                        <li>أنت مسؤول عن الحفاظ على سرية معلومات حسابك</li>
+                        <li>الشركة لها الحق في تعليق أو إلغاء أي حساب يُستخدم بشكل غير قانوني أو مخالف للشروط</li>
+                        <li>يُمنع إنشاء حسابات وهمية أو متعددة بشكل مخالف</li>
+                    </ul>
+                </div>
+
+                <h3>6️⃣ التعديلات</h3>
+                <div class="section">
+                    <ul>
+                        <li>قد نقوم بتحديث هذه الشروط أو سياسة الخصوصية من وقت لآخر</li>
+                        <li>سيتم إشعارك بأي تغييرات جوهرية عبر التطبيق أو البريد الإلكتروني</li>
+                        <li>استمرارك في استخدام التطبيق بعد التعديلات يعني موافقتك عليها</li>
+                    </ul>
+                </div>
+
+                <h3>7️⃣ الإلغاء والاسترجاع</h3>
+                <div class="section">
+                    <ul>
+                        <li>يمكنك إلغاء الطلب قبل وصول السائق وفقًا لسياسة الإلغاء</li>
+                        <li>قد تُفرض رسوم إلغاء في حالة الإلغاء المتأخر</li>
+                        <li>استرجاع المدفوعات يتم وفقًا لسياسة الاسترجاع المعتمدة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- التواصل -->
+            <div class="contact-box">
+                <h3>📞 التواصل والدعم الفني</h3>
+                <p>لأي استفسارات أو مساعدة، يمكنك التواصل معنا:</p>
+                <a href="tel:+9647722108087">+964 772 210 8087</a>
+            </div>
+
+            <div class="last-updated">
+                <p>آخر تحديث: نوفمبر 2024</p>
+                <p>جميع الحقوق محفوظة © تطبيق اسحبني</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>تطبيق اسحبني - منصة النقل والتوصيل الذكية</p>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabId) {
+            const tabs = document.querySelectorAll('.tab-content');
+            const navTabs = document.querySelectorAll('.nav-tab');
+            
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            navTabs.forEach(navTab => {
+                navTab.classList.remove('active');
+            });
+            
+            document.getElementById(tabId).classList.add('active');
+            event.target.classList.add('active');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
